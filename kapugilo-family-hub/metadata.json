@@ -1,0 +1,6 @@
+{
+  "name": "KAPUGILO FAMILY HUB",
+  "description": "Jukwaa la kisasa la mawasiliano, kumbukumbu, matukio, mti wa ukoo, mazungumzo na usimamizi wa wanafamilia ya Kapugilo katika lugha ya Kiswahili.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
